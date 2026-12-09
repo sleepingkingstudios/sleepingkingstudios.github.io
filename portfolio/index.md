@@ -6,15 +6,15 @@ breadcrumbs:
   - label: Portfolio
 projects:
   cuprum:
-    latest_version: v1.3.1
+    latest_version: v1.4.0
   cuprum_cli:
     latest_version: v0.2.0
   rspec_sleeping_king_studios:
-    latest_version: v2.8.5
+    latest_version: v2.8.6
   sleeping_king_studios_docs:
     latest_version: v0.3.0
   sleeping_king_studios_tools:
-    latest_version: v1.3.0
+    latest_version: v1.4.0
   stannum:
     latest_version: v0.4.1
 ---
